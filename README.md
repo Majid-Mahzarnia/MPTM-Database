@@ -20,10 +20,10 @@ The MPTM-IR router publishes this file when its active list changes (every 6 hou
 
 - `iran-domains.txt`: Iranian-hosted domains, one per line, sorted. Snapshot of
   [bootmortis/iran-hosted-domains](https://github.com/bootmortis/iran-hosted-domains) (MIT, see `LICENSE.iran-domains`).
-  Updated by hand; not yet applied on the router.
+  Updated by hand. The router does not load this file; it routes every `.ir` name direct by DNS rule. Other names here are not applied yet.
 
 <div dir="rtl" align="right">
 
-فایل `iran-domains.txt` فهرست دامنه‌های ایرانی است. فعلاً دستی به‌روز می‌شود و هنوز روی روتر اعمال نشده است.
+فایل `iran-domains.txt` فهرست دامنه‌های ایرانی است. دستی به‌روز می‌شود. روتر این فایل را نمی‌خواند؛ همه‌ی دامنه‌های `.ir` را با یک قانون DNS مستقیم می‌کند و بقیه‌ی دامنه‌ها هنوز اعمال نشده‌اند.
 
 </div>
