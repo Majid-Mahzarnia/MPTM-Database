@@ -27,3 +27,26 @@ The MPTM-IR router publishes this file when its active list changes (every 6 hou
 فایل `iran-domains.txt` فهرست دامنه‌های ایرانی است. دستی به‌روز می‌شود. روتر این فایل را نمی‌خواند؛ همه‌ی دامنه‌های `.ir` را با یک قانون DNS مستقیم می‌کند و بقیه‌ی دامنه‌ها هنوز اعمال نشده‌اند.
 
 </div>
+
+## Flow
+
+![flow](docs/flow.svg)
+
+## Setup / راه‌اندازی
+
+1. Install the updater and publisher from [MPTM](https://github.com/Majid-Mahzarnia/MPTM/blob/main/docs/en/INSTALL.md) (section 6).
+2. In the publisher script, set your repository name.
+3. Create a fine-grained token for this repository only (Contents: read and write) and keep it only on the router.
+4. Keep local values in `env/` (copy `env.example/`); it is never pushed.
+
+To use the list elsewhere:
+`https://raw.githubusercontent.com/Majid-Mahzarnia/MPTM-Database/main/iran-db.txt`
+
+## Troubleshooting / رفع اشکال
+
+| Symptom / نشانه | Fix / راه حل |
+| --- | --- |
+| List not updating / فهرست به‌روز نمی‌شود | `/log print where message~"MPTM DB"`; `/system script run MPTM-DB-Updater-V2`, then `MPTM-DB-Publisher` |
+| `NO TOKEN`, HTTP 401/403 | recreate the token / توکن را دوباره بسازید |
+| `ACTIVE DB INVALID` | fewer than 1000 entries; fix the updater first / اول به‌روزرسان را درست کنید |
+| Push rejected locally / push محلی رد می‌شود | the router commits too: `git pull --ff-only` first |
