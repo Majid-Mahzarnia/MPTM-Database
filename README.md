@@ -15,3 +15,15 @@ The MPTM-IR router publishes this file when its active list changes (every 6 hou
 فهرست رنج‌های IPv4 ایران که از تونل رد نمی‌شوند. این نسخه در ۲۶ دسامبر ۲۰۲۶ با لیست فعال روتر مطابقت داده شد. روتر هنگام تغییر لیست، خودش این فایل را به‌روز می‌کند (هر ۶ ساعت؛ نیاز به توکن روی روتر).
 
 </div>
+
+## Domains
+
+- `iran-domains.txt`: Iranian-hosted domains, one per line, sorted. Snapshot of
+  [bootmortis/iran-hosted-domains](https://github.com/bootmortis/iran-hosted-domains) (MIT, see `LICENSE.iran-domains`).
+  Updated by hand; not yet applied on the router.
+
+<div dir="rtl" align="right">
+
+فایل `iran-domains.txt` فهرست دامنه‌های ایرانی است. فعلاً دستی به‌روز می‌شود و هنوز روی روتر اعمال نشده است.
+
+</div>
