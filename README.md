@@ -2,6 +2,11 @@
 
 [MPTM](https://github.com/Majid-Mahzarnia/MPTM) list of Iranian IPv4 ranges that bypass the tunnel.
 
+## Install the routers | نصب روترها
+
+- 🤖 [One-prompt installation with AI | نصب تک‌پرامپتی](https://github.com/Majid-Mahzarnia/MPTM/blob/main/docs/AI-INSTALL.md)
+- 🛠 Manual, no AI | دستی: [English](https://github.com/Majid-Mahzarnia/MPTM/blob/main/docs/en/INSTALL.md) | [فارسی](https://github.com/Majid-Mahzarnia/MPTM/blob/main/docs/fa/INSTALL.md)
+
 - `iran-db.txt`: one CIDR per line, sorted, no overlaps.
 
 This is the list verified as active on the router on 2026-12-26. It is the intersection of
