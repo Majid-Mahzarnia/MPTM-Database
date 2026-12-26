@@ -70,3 +70,7 @@ Propose one fix and wait for approval.
 ```
 
 More: [prompt library](https://github.com/Majid-Mahzarnia/MPTM/blob/main/docs/PROMPT-LIBRARY.md).
+
+Note: the ownership transfer script in MPTM (`deployment/take-ownership.rsc`) is **untested** (syntax check only).
+
+توجه: اسکریپت انتقال مالکیت در MPTM **آزمایش نشده است** (فقط بررسی نحو).
