@@ -50,3 +50,23 @@ To use the list elsewhere:
 | `NO TOKEN`, HTTP 401/403 | recreate the token / توکن را دوباره بسازید |
 | `ACTIVE DB INVALID` | fewer than 1000 entries; fix the updater first / اول به‌روزرسان را درست کنید |
 | Push rejected locally / push محلی رد می‌شود | the router commits too: `git pull --ff-only` first |
+
+## Router account and ownership / یوزر و مالکیت
+
+The publisher and updater are RouterOS scripts with an owner account. Before disabling or removing that account, follow
+[Router accounts](https://github.com/Majid-Mahzarnia/MPTM/blob/main/docs/en/ACCOUNTS.md) and confirm a publish still works.
+
+پیش از غیرفعال کردن یوزر روتر، [راهنمای یوزرها](https://github.com/Majid-Mahzarnia/MPTM/blob/main/docs/fa/ACCOUNTS.md) را دنبال کنید و مطمئن شوید انتشار هنوز کار می‌کند.
+
+## Ready prompts / پرامپت‌های آماده
+
+```text
+Check read-only that the IP list updater and publisher on MPTM-IR ran, that the active list has over 1000 entries,
+and that iran-db.txt on GitHub matches it. Report differences. Change nothing.
+```
+```text
+The list stopped publishing. Find out why from the router log and the token permissions, without printing the token.
+Propose one fix and wait for approval.
+```
+
+More: [prompt library](https://github.com/Majid-Mahzarnia/MPTM/blob/main/docs/PROMPT-LIBRARY.md).
